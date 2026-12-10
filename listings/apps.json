@@ -1,15 +1,13 @@
 {
   "almond": {
     "repositories": [
-      "central",
-      "jitpack"
+      "central"
     ],
     "dependencies": [
       "sh.almond::scala-kernel:latest.release"
     ],
     "shared": [
-      "sh.almond::scala-kernel-api",
-      "sh.almond:::scala-kernel-api"
+      "sh.almond::scala-kernel-api"
     ],
     "classifiers": [
       "_",
@@ -18,8 +16,27 @@
     "versionOverrides": [
       {
         "versionRange": "(,0.15.0)",
+        "repositories": [
+          "central",
+          "jitpack"
+        ],
         "dependencies": [
           "sh.almond:::scala-kernel:latest.release"
+        ],
+        "shared": [
+          "sh.almond::scala-kernel-api",
+          "sh.almond:::scala-kernel-api"
+        ]
+      },
+      {
+        "versionRange": "[0.15.0,0.16.0)",
+        "repositories": [
+          "central",
+          "jitpack"
+        ],
+        "shared": [
+          "sh.almond::scala-kernel-api",
+          "sh.almond:::scala-kernel-api"
         ]
       }
     ]
