@@ -406,6 +406,21 @@
       }
     ]
   },
+  "kometa": {
+    "repositories": [
+      "central"
+    ],
+    "dependencies": [
+      "io.github.matejcerny:kometa-server_3:latest.release"
+    ],
+    "mainClass": "kometa.server.Main",
+    "launcherType": "graalvm-native-image",
+    "prebuiltBinaries": {
+      "aarch64-apple-darwin": "gz+https://github.com/matejcerny/kometa/releases/download/v${version}/kometa-aarch64-apple-darwin.gz",
+      "x86_64-pc-linux": "gz+https://github.com/matejcerny/kometa/releases/download/v${version}/kometa-x86_64-pc-linux.gz",
+      "aarch64-pc-linux": "gz+https://github.com/matejcerny/kometa/releases/download/v${version}/kometa-aarch64-pc-linux.gz"
+    }
+  },
   "ktfmt": {
     "repositories": [
       "central"
